@@ -1,5 +1,22 @@
 # Version & Help Flags
 
+TL;DR - handle version and help out-of-band so that it works with POSIX, BSD, Go, and subcommand flag styles.
+
+```go
+   if len(os.Args) > 1 {
+      switch os.Args[1] {
+      case "-V", "version", "-version", "--version":
+         printVersion()
+         return
+      case "help", "-help", "--help":
+         mainFlags.Usage()
+         os.Exit(0)
+         return
+      }
+   }
+```
+
+`main.go`:
 ```go
 package main
 
@@ -40,10 +57,6 @@ func main() {
       case "-V", "version", "-version", "--version":
          printVersion()
          return
-      }
-   }
-   if len(os.Args) > 1 {
-      switch os.Args[1] {
       case "help", "-help", "--help":
          mainFlags.Usage()
          os.Exit(0)
