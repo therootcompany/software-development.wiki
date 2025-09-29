@@ -114,3 +114,23 @@ func init() {
    }
 }
 ```
+
+# http router
+
+```go
+   port := 8080
+   flag.IntVar(&port, "port", port, "Port to listen on")
+
+   bind := "127.0.0.1"
+   flag.StringVar(&bind, "bind", bind, "Address to bind to")
+
+   // ...
+
+   mux := http.NewServeMux()
+   m := mw.New(jsonapi.LogPanics, routes.RequireCustomer)
+   mux.HandleFunc("GET /api/greet/{greeting}", m.Handle(routes.Greet))
+
+   addr := fmt.Sprintf("%s:%d", bind, port)
+   log.Printf("Listening on %s ...\n", addr)
+   log.Fatal(http.ListenAndServe(addr, mux))
+```
