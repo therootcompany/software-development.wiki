@@ -52,6 +52,14 @@ func main() {
    var showVersion bool
    mainFlags.BoolVar(&showVersion, "version", false, "Print version and exit")
 
+   mainFlags.Usage = func() {
+      printVersion()
+      fmt.Fprintf(os.Stderr, "\n")
+      fmt.Fprintf(os.Stderr, "USAGE\n")
+      fmt.Fprintf(os.Stderr, "   CHANGEME [options] <url>\n")
+      mainFlags.PrintDefaults()
+   }
+
    if len(os.Args) > 1 {
       switch os.Args[1] {
       case "-V", "version", "-version", "--version":
