@@ -37,14 +37,14 @@ func main() {
 
    if len(os.Args) > 1 {
       switch os.Args[1] {
-      case "-V", "version", "--version":
+      case "-V", "version", "-version", "--version":
          printVersion()
          return
       }
    }
    if len(os.Args) > 1 {
       switch os.Args[1] {
-      case "help", "--help":
+      case "help", "-help", "--help":
          mainFlags.Usage()
          os.Exit(0)
          return
