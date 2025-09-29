@@ -90,6 +90,8 @@ func main() {
 }
 ```
 
+Note: TinyGo handles ldflags and compile-time variable replacement differently, so they must be set at runtime in `init()`.
+
 ```go
 // set by GoReleaser via ldflags
 var (
