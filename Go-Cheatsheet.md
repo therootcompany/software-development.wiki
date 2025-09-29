@@ -1,4 +1,4 @@
-# Version & Help Flags
+# Help & Version Flags
 
 TL;DR - handle version and help out-of-band so that it works with POSIX, BSD, Go, and subcommand flag styles.
 
