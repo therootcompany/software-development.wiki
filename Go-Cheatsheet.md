@@ -1,0 +1,93 @@
+# Version & Help Flags
+
+```go
+package main
+
+import (
+   "flag"
+   "fmt"
+)
+
+const (
+   name         = "CHANGEME"
+   licenseYear  = "20XX"
+   licenseOwner = "CHANGE ME"
+   licenseType  = "MPL-2.0"
+)
+
+// set by GoReleaser via ldflags
+var (
+   version = "0.0.0-dev"
+   commit  = "0000000"
+   date    = "0001-01-01T00:00:00Z"
+)
+
+// printVersion displays the version, commit, and build date.
+func printVersion() {
+   fmt.Fprintf(os.Stderr, "%s v%s %s (%s)\n", name, version, commit[:7], date)
+   fmt.Fprintf(os.Stderr, "Copyright (C) %s %s\n", licenseYear, licenseOwner)
+   fmt.Fprintf(os.Stderr, "Licensed under the %s license\n", licenseType)
+}
+
+func main() {
+   mainFlags := flag.NewFlagSet("", flag.ContinueOnError)
+
+   var showVersion bool
+   mainFlags.BoolVar(&showVersion, "version", false, "Print version and exit")
+
+   if len(os.Args) > 1 {
+      switch os.Args[1] {
+      case "-V", "version", "--version":
+         printVersion()
+         return
+      }
+   }
+   if len(os.Args) > 1 {
+      switch os.Args[1] {
+      case "help", "--help":
+         mainFlags.Usage()
+         os.Exit(0)
+         return
+      }
+   }
+
+   if err := mainFlags.Parse(os.Args[1:]); err != nil {
+      fmt.Println(err)
+
+      mainFlags.Usage()
+      os.Exit(1)
+      return
+   }
+
+   // Handle --version flag after parsing
+   if showVersion {
+      printVersion()
+      return
+   }
+
+   // ...
+}
+```
+
+```go
+// set by GoReleaser via ldflags
+var (
+   version = ""
+   commit  = ""
+   date    = ""
+)
+
+// workaround for `tinygo` ldflag replacement handling not allowing default values
+// See <https://github.com/tinygo-org/tinygo/issues/2976>
+func init() {
+   if len(version) == 0 {
+      version = "0.0.0-dev"
+   }
+   if len(date) == 0 {
+      date = "0001-01-01T00:00:00Z"
+   }
+   if len(commit) == 0 {
+      commit = "0000000"
+   }
+}
+```
