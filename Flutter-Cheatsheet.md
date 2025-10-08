@@ -16,6 +16,23 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 - deep linking
 - read local files and priority-upload to file storage API
 
+## Gemini
+
+```sh
+/ide enable
+```
+
+## `very_good_analysis`
+
+   1. Open your pubspec.yaml file.
+   2. Add very_good_analysis: ^10.0.0 under the dev_dependencies: section.
+   3. Run the command flutter pub get in your terminal.
+
+## multiple builds
+
+   * dev: flutter build <platform> --dart-define-from-file=dart_defines/dev.json
+   * prod: flutter build <platform> --release --dart-define-from-file=dart_defines/prod.json
+
 ## More Notes
 
 Code with Andrea
