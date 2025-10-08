@@ -33,6 +33,11 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
    * dev: flutter build <platform> --dart-define-from-file=dart_defines/dev.json
    * prod: flutter build <platform> --release --dart-define-from-file=dart_defines/prod.json
 
+```flutter
+// MUST be const otherwise spooky things happen
+const apiUrl = String.fromEnvironment('API_URL', defaultValue: 'https://default.api.example.com');
+```
+
 ## More Notes
 
 Code with Andrea
