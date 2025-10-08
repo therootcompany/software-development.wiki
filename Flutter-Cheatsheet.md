@@ -1,6 +1,22 @@
 # Flutter Notes
 
-> Meta-description summary goes here
+## Goals
+
+I'd like to learn how to get the environment set up and how to do lots of boilerplate-y things:
+- how to set up a strict linter (possibly https://pub.dev/packages/very_good_analysis)
+- how to ignore a false positive
+- how to build for different environments (url and key ids for prod vs staging vs local)
+- how to set a better default theme (possibly https://rydmike.com/flexcolorscheme/themesplayground-latest/)
+- global error handling, notification, and logging to server
+- background notification / background tasks
+- Provider or Signal state management (I'd prefer to avoid a heavy framework)
+- layout fundamentals - how to not be surprised
+- credentials (especially Passkeys)
+- user preferences (e.g. light / dark theme)
+- deep linking
+- read local files and priority-upload to file store
+
+## More Notes
 
 Code with Andrea
 - https://codewithandrea.com/articles/vscode-shortcuts-extensions-settings-flutter-development/
