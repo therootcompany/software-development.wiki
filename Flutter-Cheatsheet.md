@@ -5,7 +5,7 @@
 I'd like to learn how to get the environment set up and how to do lots of boilerplate-y things:
 - [x] how to set up a strict linter (possibly https://pub.dev/packages/very_good_analysis)
   ```sh
-  flutter pub add very_good_analysis
+  flutter pub add --dev very_good_analysis
   ```
   `analysis_options.yaml`:
   ```yaml
@@ -20,6 +20,8 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
   final unused = 0;
   ```
 - how to build for different environments (url and key ids for prod vs staging vs local)
+  ```
+  ```
 - how to set a better default theme (possibly https://rydmike.com/flexcolorscheme/themesplayground-latest/)
 - global error handling, notification, and logging to server
 - background notification / background tasks
