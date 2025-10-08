@@ -13,8 +13,12 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
   ```
   ```sh
   flutter analyze
-   
+  ```   
 - how to ignore a false positive
+  ```dart
+  // ignore unused_field, this is just for testing the linter
+  final unused = 0;
+  ```
 - how to build for different environments (url and key ids for prod vs staging vs local)
 - how to set a better default theme (possibly https://rydmike.com/flexcolorscheme/themesplayground-latest/)
 - global error handling, notification, and logging to server
