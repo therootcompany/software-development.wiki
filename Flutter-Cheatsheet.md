@@ -22,6 +22,13 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 /ide enable
 ```
 
+## Build issues
+
+```sh
+flutter clean
+flutter pub get
+```
+
 ## `very_good_analysis`
 
    1. Open your pubspec.yaml file.
