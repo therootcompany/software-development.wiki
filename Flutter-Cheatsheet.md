@@ -14,7 +14,7 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 - credentials (especially Passkeys)
 - user preferences (e.g. light / dark theme)
 - deep linking
-- read local files and priority-upload to file store
+- read local files and priority-upload to file storage API
 
 ## More Notes
 
