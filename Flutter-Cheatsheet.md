@@ -3,7 +3,17 @@
 ## Goals
 
 I'd like to learn how to get the environment set up and how to do lots of boilerplate-y things:
-- how to set up a strict linter (possibly https://pub.dev/packages/very_good_analysis)
+- [x] how to set up a strict linter (possibly https://pub.dev/packages/very_good_analysis)
+  ```sh
+  flutter pub add very_good_analysis
+  ```
+  `analysis_options.yaml`:
+  ```yaml
+  include: package:very_good_analysis/analysis_options.yaml
+  ```
+  ```sh
+  flutter analyze
+   
 - how to ignore a false positive
 - how to build for different environments (url and key ids for prod vs staging vs local)
 - how to set a better default theme (possibly https://rydmike.com/flexcolorscheme/themesplayground-latest/)
