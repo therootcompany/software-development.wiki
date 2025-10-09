@@ -73,6 +73,12 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 - deep linking
 - read local files and priority-upload to file storage API
 
+## Understanding layout
+
+- From web: https://docs.flutter.dev/get-started/flutter-for/web-devs
+- Layout: https://docs.flutter.dev/ui/layout
+- Lab: https://docs.flutter.dev/ui/layout/tutorial
+
 ## Gemini
 
 ```sh
