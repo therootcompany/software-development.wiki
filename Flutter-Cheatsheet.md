@@ -80,6 +80,23 @@ npm install -g @google/gemini-cli
 gemini extensions install https://github.com/gemini-cli-extensions/flutter.git --auto-update
 ```
 
+Context7 MCP for up-to-date docs (API Key is optional for higher rate limits)
+
+`~/.gemini/settings.json`:
+```json
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ]
+    }
+  }
+}
+```
+
 ```text
 Flutter
 - Install Extenions
