@@ -65,6 +65,7 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
   ```
 - how to set a better default theme (possibly https://rydmike.com/flexcolorscheme/themesplayground-latest/)
 - global error handling, notification, and logging to server
+  - https://docs.flutter.dev/testing/errors
 - background notification / background tasks
 - Provider or Signal state management (I'd prefer to avoid a heavy framework)
 - layout fundamentals - how to not be surprised
