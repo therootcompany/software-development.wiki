@@ -79,6 +79,15 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 - Layout: https://docs.flutter.dev/ui/layout
 - Lab: https://docs.flutter.dev/ui/layout/tutorial
 
+### Preview
+
+- https://m3.material.io/components/chips/overview
+- https://rydmike.com/flexcolorscheme/themesplayground-latest/
+
+### Sharing
+
+- https://www.widgetbook.io/
+
 ## Gemini
 
 ```sh
