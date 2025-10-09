@@ -99,7 +99,7 @@ Context7 MCP for up-to-date docs (API Key is optional for higher rate limits)
 
 ```text
 Flutter
-- Install Extenions
+- Install Extensions
   - Gemini CLI Companion
 ```
 
