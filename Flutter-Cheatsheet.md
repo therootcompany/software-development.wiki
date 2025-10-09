@@ -20,7 +20,48 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
   final unused = 0;
   ```
 - how to build for different environments (url and key ids for prod vs staging vs local)
+  `./lib/main.dart`:
+  ```dart
+  const titleSuffix = String.fromEnvironment(
+     'titleSuffix',
+     defaultValue: ' - Local Build',
+  );
   ```
+  `./dart_defines/prod.json`:
+  ```json
+  {
+     "API_URL": "https://api.example.com",
+     "titleSuffix": ""
+  }
+  ```
+  `./dart_defines/dev.json`:
+  ```json
+  {
+     "API_URL": "https://api.example.com",
+     "titleSuffix": " - Dev Build"
+  }
+  ```
+  `./.vscode/launch.json`
+  ```json
+  {
+     "version": "0.2.0",
+     "configurations": [
+        {
+           "name": "Flutter (dev)",
+           "request": "launch",
+           "type": "dart",
+           "flutterMode": "debug",
+           "args": ["--dart-define-from-file=dart_defines/dev.json"]
+        },
+        {
+           "name": "Flutter (prod)",
+           "request": "launch",
+           "type": "dart",
+           "flutterMode": "release",
+           "args": ["--dart-define-from-file=dart_defines/prod.json"]
+        }
+     ]
+  }
   ```
 - how to set a better default theme (possibly https://rydmike.com/flexcolorscheme/themesplayground-latest/)
 - global error handling, notification, and logging to server
