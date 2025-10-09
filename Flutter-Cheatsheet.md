@@ -35,6 +35,17 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 ## Gemini
 
 ```sh
+npm install -g @google/gemini-cli
+gemini extensions install https://github.com/gemini-cli-extensions/flutter.git --auto-update
+```
+
+```text
+Flutter
+- Install Extenions
+  - Gemini CLI Companion
+```
+
+```sh
 /ide enable
 ```
 
