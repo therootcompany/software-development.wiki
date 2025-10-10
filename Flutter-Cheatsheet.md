@@ -20,6 +20,9 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
   final unused = 0;
   ```
 - how to build for different environments (url and key ids for prod vs staging vs local)
+  ```sh
+  flutter --dart-define-from-file=./dart_defines/dev.json
+  ```
   `./lib/main.dart`:
   ```dart
   const titleSuffix = String.fromEnvironment(
