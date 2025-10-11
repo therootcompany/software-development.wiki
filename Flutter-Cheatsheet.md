@@ -77,7 +77,12 @@ I'd like to learn how to get the environment set up and how to do lots of boiler
 - deep linking
 - read local files and priority-upload to file storage API
 
-## Understanding layout
+## Dart Packages
+
+- https://dart.dev/tools/pub/package-layout
+- https://docs.flutter.dev/packages-and-plugins/developing-packages
+
+## Understanding GUI layout
 
 - From web: https://docs.flutter.dev/get-started/flutter-for/web-devs
 - Layout: https://docs.flutter.dev/ui/layout
