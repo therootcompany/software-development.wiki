@@ -224,7 +224,7 @@ func contains(haystack []string, needle string) bool {
 
 https://phrase.com/blog/posts/internationalization-i18n-go/
 
-### HTTP Request
+## HTTP Request
 
 In part from https://blog.cloudflare.com/the-complete-guide-to-golang-net-http-timeouts/
 
@@ -261,7 +261,7 @@ if err != nil {
 defer resp.Body.Close()
 ```
 
-### Base64 (and Random IDs)
+## Base64 (and Random IDs)
 
 ```go
 s := base64.RawURLEncoding.EncodeToString([]byte(data))
@@ -271,7 +271,7 @@ s := base64.RawURLEncoding.EncodeToString([]byte(data))
 b, err := base64.RawURLEncoding.DecodeString(s)
 ```
 
-### Random IDs
+## Random IDs
 
 ```go
 var Rando = rand.Reader
@@ -416,7 +416,7 @@ fmt.Sprintf("'%-0*s'\n", 10, "Hello")
     }
 ```
 
-### HTTP Test Server
+## HTTP Test Server
 
 ```go
 var srv *httptest.Server
@@ -469,7 +469,7 @@ TODO
 
 # Security
 
-### Compare
+## Compare
 
 ```go
 import "crypto/subtle"
