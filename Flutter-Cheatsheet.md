@@ -218,6 +218,7 @@ Project Anatomy
 - Project
 - Plugin
   - cross-platform module, platform-specific bits
+    - https://docs.bitrise.io/en/bitrise-ci/workflows-and-pipelines/workflows/workflow-recipes-for-cross-platform-projects.html
   - bi-directional messaging system
 - Package
   - The thing that contains code that installs
@@ -254,3 +255,9 @@ Streams
 - Consumer
 
 Responsive
+
+## Notable Packages
+
+- Very Good Analysis https://pub.dev/packages/very_good_analysis
+- Signals
+- Audio Player https://pub.dev/packages/flutter_soloud
