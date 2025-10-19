@@ -260,4 +260,5 @@ Responsive
 
 - Very Good Analysis https://pub.dev/packages/very_good_analysis
 - Signals
+- Native Splash https://pub.dev/packages/flutter_native_splash
 - Audio Player https://pub.dev/packages/flutter_soloud
