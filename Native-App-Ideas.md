@@ -22,9 +22,9 @@ The one I'm most interested in is the Music Player. A scaled-down use case would
 
 # Technologies
 
-- Touch ID / Keychain
-- Settings
-- Cache
+- Passkeys / Touch ID / Keychain
+- App Settings
+- Data Cache
 - Concurrent network requests (downloads, API calls)
 - Concurrent media use (e.g. crossfade, or playing a video and handling a UI bell)
 - Multiple windows
@@ -34,3 +34,22 @@ The one I'm most interested in is the Music Player. A scaled-down use case would
 - Resume a table to its scroll position
 - Capture screen or camera or something
 - Resume a window/container to its last size
+- Deep-linking
+- Build for different environments (prod, dev)
+
+## Linting
+
+- General config, tools to use
+- How to ignore false positive
+
+## Apple
+
+- Layout fundamentals (how to not be surprised)
+- Privileged access vs Sandboxes
+- iCloud sync
+
+## Flutter
+
+- Layout fundamentals (how to not be surprised)
+- Theming
+- Signal State management
