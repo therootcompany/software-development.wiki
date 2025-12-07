@@ -4,21 +4,57 @@ Get a thing into the app store, even in a very oversimplified but unique form.
 
 # Ideas
 
-There's a number of specific use cases I have in mind. I'll detail them a bit later but in very very short:
-
-- Multi-Window, Multi-Library Music Player on Desktop (resumable playlists, christmas songs don't shuffle with metal)
-- Audiobook Player with sync between Phone and Desktop (also: sleep after n chapters, which Audible just added, finally)
-- Airplay Alarm (wake up the whole family by blasting the 5.1 AVR system)
-- Encrypted Notes synced across Phone and Desktop (Keychain Access / Password App / iCloud Passkey)
-- Airplay NFC (print cards with movie titles that the kids can tap to the iPad to play on TV)
-- Ollama (local LLM) Chat (all of the ones that exist that I've tried - even paid - are pretty lackluster)
-- ISO image burner (like Raspberry Pi Imager - nothing unique, except maybe syncable download URLs)
-- Bulk SMS Messenger (likely using the URL + app-switch hack, to quickly message many people)
-- Standalone Authenticator App (except that Proton literally released exactly what people have been wanting, yesterday)
+There's a number of specific use cases I have in mind.
 
 I think the easiest one to tackle is Audiobook Player - it can work on Desktop and Mobile, have syncing of state and download URLs between devices, fetch data via File Browser, HTTPS, and SMB, authentication to sync files via API. There can be pro features. It's easy to scale up or down.
 
 The one I'm most interested in is the Music Player. A scaled-down use case would be to build an app specifically for OC Remix, which is an attribution-licensed collection of video game music - everything from orchestral to 8-bit to metal to keyboard, and even country.
+
+
+## Music Player
+
+- Desktop
+- Multi-Window
+- Multi-Library (Christmas songs don't shuffle with metal)
+- Resumable Playlists
+
+## Audiobook Player
+
+- Sync between Phone and Desktop
+- Sleep after n chapters (Audible just added this, finally)
+
+## Cast / AirPlay Alarm
+
+- wake up the whole family by blasting the 5.1 AVR system
+
+## Encrypted Notes
+
+- synced across Phone and Desktop (Keychain Access / Password App / iCloud Passkey)
+
+## Airplay NFC
+
+- print cards with movie titles that the kids can tap to the iPad to play on TV
+- like Yoto, but for the TV too
+
+## Local LLM Chat
+
+- table stakes stuff: chat history, choose model, URL and API key
+- ability to read files
+
+## ISO image burner
+
+- like Raspberry Pi Imager
+- login and sync download URLs between instances
+
+## Bulk SMS Messenger
+
+- likely using the URL + app-switch hack, to quickly message many people
+- for messaging 100 people at church or work about an event
+
+## Standalone Authenticator App
+
+- Proton finally released one of these
+- Sync between devices
 
 # Technologies
 
