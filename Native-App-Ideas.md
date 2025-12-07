@@ -11,47 +11,47 @@ I think the easiest one to tackle is Audiobook Player - it can work on Desktop a
 The one I'm most interested in is the Music Player. A scaled-down use case would be to build an app specifically for OC Remix, which is an attribution-licensed collection of video game music - everything from orchestral to 8-bit to metal to keyboard, and even country.
 
 
-## Music Player
+### Music Player
 
 - Desktop
 - Multi-Window
 - Multi-Library (Christmas songs don't shuffle with metal)
 - Resumable Playlists
 
-## Audiobook Player
+### Audiobook Player
 
 - Sync between Phone and Desktop
 - Sleep after n chapters (Audible just added this, finally)
 
-## Cast / AirPlay Alarm
+### Cast / AirPlay Alarm
 
 - wake up the whole family by blasting the 5.1 AVR system
 
-## Encrypted Notes
+### Encrypted Notes
 
 - synced across Phone and Desktop (Keychain Access / Password App / iCloud Passkey)
 
-## Airplay NFC
+### Airplay NFC
 
 - print cards with movie titles that the kids can tap to the iPad to play on TV
 - like Yoto, but for the TV too
 
-## Local LLM Chat
+### Local LLM Chat
 
 - table stakes stuff: chat history, choose model, URL and API key
 - ability to read files
 
-## ISO image burner
+### ISO image burner
 
 - like Raspberry Pi Imager
 - login and sync download URLs between instances
 
-## Bulk SMS Messenger
+### Bulk SMS Messenger
 
 - likely using the URL + app-switch hack, to quickly message many people
 - for messaging 100 people at church or work about an event
 
-## Standalone Authenticator App
+### Standalone Authenticator App
 
 - Proton finally released one of these
 - Sync between devices
