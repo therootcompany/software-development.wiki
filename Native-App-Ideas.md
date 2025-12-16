@@ -90,6 +90,7 @@ The one I'm most interested in is the Music Player. A scaled-down use case would
   ```
 - SSH in Sandbox with ProxyCommand and JumpBox support
 - Native SSH (no sandbox / download helper)
+- Webhook for notifications (SMS, Email, etc)
 
 # Technologies
 
