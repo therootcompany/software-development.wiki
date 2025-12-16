@@ -88,6 +88,8 @@ The one I'm most interested in is the Music Player. A scaled-down use case would
     "status.memory": "ram:gb:2048",
   }
   ```
+- SSH in Sandbox with ProxyCommand and JumpBox support
+- Native SSH (no sandbox / download helper)
 
 # Technologies
 
