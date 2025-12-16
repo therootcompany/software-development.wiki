@@ -56,6 +56,39 @@ The one I'm most interested in is the Music Player. A scaled-down use case would
 - Proton finally released one of these
 - Sync between devices
 
+### Server Status Monitor
+
+- Ping
+- CPU, RAM, Disk
+- Load
+- Use prescribed or templated JSON, for example:
+  ```json
+  {
+    "status": "ok",
+    "load": [4.3, 2.53, 2.89],
+    "load_max": 8,
+    "cpu": 346.95,
+    "cpu_max": 800.0,
+    "ram": "56mb",
+    "ram_max": "1024mb",
+    "disks": [
+      "/": "3.54gb",
+      "/_max": "8gb",
+      "/mnt/storage": "22gb",
+      "/mnt/storage_max": "100gb", 
+    ]
+  }
+  ```
+  ```json5
+  // template-ish map
+  {
+    "<path>": "target:value:max_value"
+    "status.code": "status:ok=200",
+    "status.cpuinfo.percent": "cpu:percent:800",
+    "status.memory": "ram:gb:2048",
+  }
+  ```
+
 # Technologies
 
 - Passkeys / Touch ID / Keychain
