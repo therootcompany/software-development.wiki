@@ -41,22 +41,31 @@ var (
 
 // printVersion displays the version, commit, and build date.
 func printVersion() {
+   if len(commit) > 7 {
+      commit = commit[:7]
+   }
    fmt.Fprintf(os.Stderr, "%s v%s %s (%s)\n", name, version, commit[:7], date)
    fmt.Fprintf(os.Stderr, "Copyright (C) %s %s\n", licenseYear, licenseOwner)
    fmt.Fprintf(os.Stderr, "Licensed under the %s license\n", licenseType)
 }
 
+type MainConfig struct {
+   showVersion bool
+}
+
 func main() {
+   cfg := CLIConfig{}
+
    mainFlags := flag.NewFlagSet("", flag.ContinueOnError)
 
-   var showVersion bool
-   mainFlags.BoolVar(&showVersion, "version", false, "Print version and exit")
+   mainFlags.BoolVar(&cfg.showVersion, "version", false, "Print version and exit")
 
    mainFlags.Usage = func() {
       printVersion()
-      fmt.Fprintf(os.Stderr, "\n")
-      fmt.Fprintf(os.Stderr, "USAGE\n")
-      fmt.Fprintf(os.Stderr, "   CHANGEME [options] <url>\n")
+      out := mainFlags.Output()
+      _, _ = fmt.Fprintf(out, "\n")
+      _, _ = fmt.Fprintf(out, "USAGE\n")
+      _, _ = fmt.Fprintf(out, "   CHANGEME [options] <url>\n")
       mainFlags.PrintDefaults()
    }
 
@@ -66,22 +75,23 @@ func main() {
          printVersion()
          return
       case "help", "-help", "--help":
+         mainFlags.SetOutput(os.Stdout)
          mainFlags.Usage()
-         os.Exit(0)
          return
       }
    }
 
    if err := mainFlags.Parse(os.Args[1:]); err != nil {
-      fmt.Println(err)
+      fmt.Fprintln(os.Stderr, err)
 
+      mainFlags.SetOutput(os.Stderr)
       mainFlags.Usage()
       os.Exit(1)
       return
    }
 
    // Handle --version flag after parsing
-   if showVersion {
+   if cfg.showVersion {
       printVersion()
       return
    }
