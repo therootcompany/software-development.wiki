@@ -127,7 +127,17 @@ func init() {
 
 # http router
 
+https://pkg.go.dev/github.com/therootcompany/golib/http/middleware#section-readme
+
 ```go
+import (
+   "github.com/therootcompany.com/golib/http/middleware"
+   // ...
+)
+
+func main() {
+   // ...
+
    port := 8080
    flag.IntVar(&port, "port", port, "Port to listen on")
 
@@ -137,12 +147,21 @@ func init() {
    // ...
 
    mux := http.NewServeMux()
-   m := mw.New(jsonapi.LogPanics, routes.RequireCustomer)
-   mux.HandleFunc("GET /api/greet/{greeting}", m.Handle(routes.Greet))
+   m := middleware.WithMux(jsonapi.LogPanics, routes.RequireCustomer)
+   m.HandleFunc("GET /api/greet/{greeting}", routes.Greet)
+
+   authM := m.With(requireUser)
+   authM.HandleFunc("GET /api/me", routes.Profile)
+
+   adminM := m.With(requireAdmin)
+   adminM.HandleFunc("GET /api/users", routes.UserList)
 
    addr := fmt.Sprintf("%s:%d", bind, port)
    log.Printf("Listening on %s ...\n", addr)
    log.Fatal(http.ListenAndServe(addr, mux))
+
+   // ...
+}
 ```
 
 GoDoc Tricks: <https://pkg.go.dev/github.com/fluhus/godoc-tricks>
@@ -153,13 +172,13 @@ https://chrome.google.com/webstore/detail/go-search-extension/epanejkfcekejmmfbc
 
 ## new project
 
-```bash
+```sh
 go mod init github.com/coolaj86/projectname
 ```
 
 ## tools package
 
-```bash
+```sh
 mkdir -p tools
 
 go get github.com/goware/modvendor
